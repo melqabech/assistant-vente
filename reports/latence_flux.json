@@ -1,0 +1,7 @@
+{
+ "n": 100,
+ "mediane_s": 0.527,
+ "p95_s": 0.551,
+ "max_s": 0.946,
+ "recherche_filtree_ms": 85
+}

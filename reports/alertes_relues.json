@@ -1,0 +1,1647 @@
+{
+ "alertes": 180,
+ "defectueuses_apres_relecture": 28,
+ "mal_ecrites": 9,
+ "illisibles_ou_incompletes": 19,
+ "methode": "relecture de la liste d'ingrédients enregistrée, sans voir l'emballage ; en cas de doute, comptée comme fausse alerte",
+ "detail": [
+  {
+   "code": "0810169970270",
+   "nom": "Brut Original",
+   "alertes": [
+    "sulfites"
+   ],
+   "fiche_defectueuse": false,
+   "motif": null
+  },
+  {
+   "code": "3011360002075",
+   "nom": "Knorr Bouillon Bœuf 15 Tablettes 150g",
+   "alertes": [
+    "celeri"
+   ],
+   "fiche_defectueuse": false,
+   "motif": null
+  },
+  {
+   "code": "3017760548694",
+   "nom": "mini-tartelettes salées",
+   "alertes": [
+    "poisson"
+   ],
+   "fiche_defectueuse": false,
+   "motif": null
+  },
+  {
+   "code": "3017800509883",
+   "nom": "Mijoté de lentilles aux petits légumes d'aucy 380g",
+   "alertes": [
+    "celeri"
+   ],
+   "fiche_defectueuse": false,
+   "motif": null
+  },
+  {
+   "code": "3017800517635",
+   "nom": "Lentilles, tomates, petits légumes et basilic Bien Inspirés d'aucy 400g",
+   "alertes": [
+    "celeri"
+   ],
+   "fiche_defectueuse": false,
+   "motif": null
+  },
+  {
+   "code": "3021210060209",
+   "nom": "Langue De Boeuf Sauce Madère Henaff,",
+   "alertes": [
+    "moutarde"
+   ],
+   "fiche_defectueuse": false,
+   "motif": null
+  },
+  {
+   "code": "3021690020175",
+   "nom": "Lentilles Raynal et Roquelaure A l'auvergnate 820gx2",
+   "alertes": [
+    "crustaces"
+   ],
+   "fiche_defectueuse": false,
+   "motif": null
+  },
+  {
+   "code": "3033491279898",
+   "nom": "Danette saveur pistache 125 g x 4",
+   "alertes": [
+    "fruits_a_coque"
+   ],
+   "fiche_defectueuse": false,
+   "motif": null
+  },
+  {
+   "code": "3033491753558",
+   "nom": "Mousse chocolat saveur noisette",
+   "alertes": [
+    "fruits_a_coque"
+   ],
+   "fiche_defectueuse": false,
+   "motif": null
+  },
+  {
+   "code": "3033610092391",
+   "nom": "Perles de citron",
+   "alertes": [
+    "moutarde"
+   ],
+   "fiche_defectueuse": false,
+   "motif": null
+  },
+  {
+   "code": "3036811358846",
+   "nom": "Bisque de homard",
+   "alertes": [
+    "poisson"
+   ],
+   "fiche_defectueuse": false,
+   "motif": null
+  },
+  {
+   "code": "3036811366339",
+   "nom": "Velouté de Légumes Façon Poêlée",
+   "alertes": [
+    "celeri"
+   ],
+   "fiche_defectueuse": true,
+   "motif": "allergène présent dans la fiche mais mal écrit ou sous un autre nom"
+  },
+  {
+   "code": "3041090030079",
+   "nom": "IDEES DE MAMAN BOLS Pommes de Terre Poulet 2x200g Dès 8 Mois",
+   "alertes": [
+    "celeri"
+   ],
+   "fiche_defectueuse": false,
+   "motif": null
+  },
+  {
+   "code": "3041090767890",
+   "nom": "IDEES DE MAMAN BOLS 2x200g Courgettes Riz Veau Dès 12 mois",
+   "alertes": [
+    "celeri"
+   ],
+   "fiche_defectueuse": false,
+   "motif": null
+  },
+  {
+   "code": "3041090841644",
+   "nom": "Galliagest croissance 3",
+   "alertes": [
+    "poisson"
+   ],
+   "fiche_defectueuse": false,
+   "motif": null
+  },
+  {
+   "code": "3041091098627",
+   "nom": "GALLIA CALISMA Croissance 4x1l Dès 12 Mois",
+   "alertes": [
+    "poisson"
+   ],
+   "fiche_defectueuse": false,
+   "motif": null
+  },
+  {
+   "code": "3041091098641",
+   "nom": "GALLIA CALISMA Croissance 4x500ml Dès 12 Mois",
+   "alertes": [
+    "poisson"
+   ],
+   "fiche_defectueuse": false,
+   "motif": null
+  },
+  {
+   "code": "3041091422156",
+   "nom": "Emincé pomme de terre champignons et poulet à l'ancienne",
+   "alertes": [
+    "lait"
+   ],
+   "fiche_defectueuse": false,
+   "motif": null
+  },
+  {
+   "code": "3041091436399",
+   "nom": "BLEDINA BLEDICHEF Mitonné de Carottes, Petits Macaroni et Boeuf 250g Dès 24 Mois",
+   "alertes": [
+    "celeri"
+   ],
+   "fiche_defectueuse": false,
+   "motif": null
+  },
+  {
+   "code": "3041091550590",
+   "nom": "Blédiner mijoté de légumes et  quinoa",
+   "alertes": [
+    "celeri"
+   ],
+   "fiche_defectueuse": false,
+   "motif": null
+  },
+  {
+   "code": "3045320528572",
+   "nom": "Moka",
+   "alertes": [
+    "fruits_a_coque"
+   ],
+   "fiche_defectueuse": false,
+   "motif": null
+  },
+  {
+   "code": "3049580557013",
+   "nom": "Gratin dauphinois",
+   "alertes": [
+    "gluten"
+   ],
+   "fiche_defectueuse": false,
+   "motif": null
+  },
+  {
+   "code": "3077311014092",
+   "nom": "Moutarde miel",
+   "alertes": [
+    "sulfites"
+   ],
+   "fiche_defectueuse": false,
+   "motif": null
+  },
+  {
+   "code": "3095759149015",
+   "nom": "Allumettes de Poulet - Fumé - Halal",
+   "alertes": [
+    "celeri"
+   ],
+   "fiche_defectueuse": false,
+   "motif": null
+  },
+  {
+   "code": "3124480188694",
+   "nom": "1L PULCO CITRONNADE PETI CITRO",
+   "alertes": [
+    "sulfites"
+   ],
+   "fiche_defectueuse": false,
+   "motif": null
+  },
+  {
+   "code": "3154230800729",
+   "nom": "L'original Jambon & Fromage sans croûte",
+   "alertes": [
+    "celeri"
+   ],
+   "fiche_defectueuse": false,
+   "motif": null
+  },
+  {
+   "code": "3173286828709",
+   "nom": "Mega t'oeufs",
+   "alertes": [
+    "fruits_a_coque"
+   ],
+   "fiche_defectueuse": false,
+   "motif": null
+  },
+  {
+   "code": "3178530424904",
+   "nom": "Petits sablés caramel beurre salé",
+   "alertes": [
+    "oeufs"
+   ],
+   "fiche_defectueuse": true,
+   "motif": "allergène présent dans la fiche mais mal écrit ou sous un autre nom"
+  },
+  {
+   "code": "3180840005612",
+   "nom": "Abricots secs",
+   "alertes": [
+    "sulfites"
+   ],
+   "fiche_defectueuse": false,
+   "motif": null
+  },
+  {
+   "code": "3181238982058",
+   "nom": "Sauce Miel Moutarde",
+   "alertes": [
+    "sulfites"
+   ],
+   "fiche_defectueuse": false,
+   "motif": null
+  },
+  {
+   "code": "3181580280031",
+   "nom": "Tartiflette au reblochon AOP",
+   "alertes": [
+    "sulfites"
+   ],
+   "fiche_defectueuse": false,
+   "motif": null
+  },
+  {
+   "code": "3184670001547",
+   "nom": "Le fondant au chocolat noir",
+   "alertes": [
+    "soja"
+   ],
+   "fiche_defectueuse": false,
+   "motif": null
+  },
+  {
+   "code": "3187671044018",
+   "nom": "2 Tartelette aux pommes",
+   "alertes": [
+    "gluten",
+    "oeufs"
+   ],
+   "fiche_defectueuse": false,
+   "motif": null
+  },
+  {
+   "code": "3217450007016",
+   "nom": "Le cornichon français au vinaigre et à l'échalote",
+   "alertes": [
+    "sulfites"
+   ],
+   "fiche_defectueuse": false,
+   "motif": null
+  },
+  {
+   "code": "3217450007030",
+   "nom": "Le cornichon français au vinaigre et à l'échalote",
+   "alertes": [
+    "sulfites"
+   ],
+   "fiche_defectueuse": false,
+   "motif": null
+  },
+  {
+   "code": "3225350000501",
+   "nom": "Pulco à diluer citron",
+   "alertes": [
+    "sulfites"
+   ],
+   "fiche_defectueuse": false,
+   "motif": null
+  },
+  {
+   "code": "3229820765303",
+   "nom": "Kit sushi",
+   "alertes": [
+    "poisson"
+   ],
+   "fiche_defectueuse": false,
+   "motif": null
+  },
+  {
+   "code": "3229820802831",
+   "nom": "TIKKA MASSALA",
+   "alertes": [
+    "lait",
+    "fruits_a_coque"
+   ],
+   "fiche_defectueuse": false,
+   "motif": null
+  },
+  {
+   "code": "3229820804378",
+   "nom": "Sauce Bo Bun",
+   "alertes": [
+    "lait"
+   ],
+   "fiche_defectueuse": false,
+   "motif": null
+  },
+  {
+   "code": "3256550086286",
+   "nom": "Cidre doux",
+   "alertes": [
+    "sulfites"
+   ],
+   "fiche_defectueuse": false,
+   "motif": null
+  },
+  {
+   "code": "3261055953414",
+   "nom": "PAD THAÏ Poulet - Nouilles, poulet  et citronnelle",
+   "alertes": [
+    "poisson",
+    "soja"
+   ],
+   "fiche_defectueuse": false,
+   "motif": null
+  },
+  {
+   "code": "3261080334257",
+   "nom": "Crevettes d'Equateur",
+   "alertes": [
+    "sulfites"
+   ],
+   "fiche_defectueuse": false,
+   "motif": null
+  },
+  {
+   "code": "3262880104903",
+   "nom": "Tapenade d'olives noires variété Tanche",
+   "alertes": [
+    "poisson"
+   ],
+   "fiche_defectueuse": true,
+   "motif": "allergène présent dans la fiche mais mal écrit ou sous un autre nom"
+  },
+  {
+   "code": "3265472088001",
+   "nom": "Vinaigrette légère Puget vinaigre de xeres ail basilic",
+   "alertes": [
+    "sulfites"
+   ],
+   "fiche_defectueuse": false,
+   "motif": null
+  },
+  {
+   "code": "3266110060113",
+   "nom": "Blanquette de veau mijotée à la crème",
+   "alertes": [
+    "sulfites"
+   ],
+   "fiche_defectueuse": false,
+   "motif": null
+  },
+  {
+   "code": "3267620300041",
+   "nom": "Gaufres Liègeoises Choco",
+   "alertes": [
+    "gluten"
+   ],
+   "fiche_defectueuse": true,
+   "motif": "liste d'ingrédients illisible, absente ou manifestement incomplète"
+  },
+  {
+   "code": "3271514117080",
+   "nom": "Houmous",
+   "alertes": [
+    "sesame"
+   ],
+   "fiche_defectueuse": false,
+   "motif": null
+  },
+  {
+   "code": "3271514170351",
+   "nom": "Les Legumes Pour Couscous",
+   "alertes": [
+    "celeri"
+   ],
+   "fiche_defectueuse": false,
+   "motif": null
+  },
+  {
+   "code": "3273070000776",
+   "nom": "Rohan",
+   "alertes": [
+    "gluten"
+   ],
+   "fiche_defectueuse": false,
+   "motif": null
+  },
+  {
+   "code": "3273120033969",
+   "nom": "Muesli sans sucres ajoutés",
+   "alertes": [
+    "fruits_a_coque"
+   ],
+   "fiche_defectueuse": false,
+   "motif": null
+  },
+  {
+   "code": "3273220076491",
+   "nom": "Le crémeux - Chocolat saveur noisette",
+   "alertes": [
+    "fruits_a_coque"
+   ],
+   "fiche_defectueuse": false,
+   "motif": null
+  },
+  {
+   "code": "3273220085394",
+   "nom": "Sojasun saveur pistache",
+   "alertes": [
+    "fruits_a_coque"
+   ],
+   "fiche_defectueuse": false,
+   "motif": null
+  },
+  {
+   "code": "3273230393762",
+   "nom": "Paleron de bœuf",
+   "alertes": [
+    "sulfites"
+   ],
+   "fiche_defectueuse": false,
+   "motif": null
+  },
+  {
+   "code": "3273670002385",
+   "nom": "Bruschettine tradition ROGER",
+   "alertes": [
+    "oeufs"
+   ],
+   "fiche_defectueuse": false,
+   "motif": null
+  },
+  {
+   "code": "3280220111190",
+   "nom": "Ail & Ciboulette",
+   "alertes": [
+    "sulfites"
+   ],
+   "fiche_defectueuse": false,
+   "motif": null
+  },
+  {
+   "code": "3280222301025",
+   "nom": "Sauce Caesar 175mL",
+   "alertes": [
+    "poisson"
+   ],
+   "fiche_defectueuse": false,
+   "motif": null
+  },
+  {
+   "code": "3281780867510",
+   "nom": "Mes Betteraves rouges à l' échalote",
+   "alertes": [
+    "moutarde"
+   ],
+   "fiche_defectueuse": false,
+   "motif": null
+  },
+  {
+   "code": "3282740381206",
+   "nom": "2 duos crevettes et cabillaud",
+   "alertes": [
+    "celeri"
+   ],
+   "fiche_defectueuse": false,
+   "motif": null
+  },
+  {
+   "code": "3288377310008",
+   "nom": "Bouillabaisse",
+   "alertes": [
+    "mollusques"
+   ],
+   "fiche_defectueuse": true,
+   "motif": "liste d'ingrédients illisible, absente ou manifestement incomplète"
+  },
+  {
+   "code": "3297760084044",
+   "nom": "Goutmand cafe",
+   "alertes": [
+    "fruits_a_coque"
+   ],
+   "fiche_defectueuse": false,
+   "motif": null
+  },
+  {
+   "code": "3302740606106",
+   "nom": "Risotto poulet & cèpes, crème fraîche, petits oignons",
+   "alertes": [
+    "celeri"
+   ],
+   "fiche_defectueuse": false,
+   "motif": null
+  },
+  {
+   "code": "3302741859105",
+   "nom": "La Paëlla Valenciana, poulet rôti, chorizo et fruits de mer",
+   "alertes": [
+    "poisson"
+   ],
+   "fiche_defectueuse": false,
+   "motif": null
+  },
+  {
+   "code": "3366760049961",
+   "nom": "Nems aux crevette",
+   "alertes": [
+    "sulfites"
+   ],
+   "fiche_defectueuse": false,
+   "motif": null
+  },
+  {
+   "code": "3366760053241",
+   "nom": "Hachis de bœuf",
+   "alertes": [
+    "crustaces"
+   ],
+   "fiche_defectueuse": false,
+   "motif": null
+  },
+  {
+   "code": "3367651000832",
+   "nom": "XXL poulet rôti crudités",
+   "alertes": [
+    "sulfites"
+   ],
+   "fiche_defectueuse": false,
+   "motif": null
+  },
+  {
+   "code": "3367651004700",
+   "nom": "Le Moelleux Jambon Emmental",
+   "alertes": [
+    "sulfites"
+   ],
+   "fiche_defectueuse": false,
+   "motif": null
+  },
+  {
+   "code": "3375160013014",
+   "nom": "Sauce beurre blanc",
+   "alertes": [
+    "poisson"
+   ],
+   "fiche_defectueuse": false,
+   "motif": null
+  },
+  {
+   "code": "3375160013021",
+   "nom": "Sauce Beurre Blanc,",
+   "alertes": [
+    "poisson"
+   ],
+   "fiche_defectueuse": false,
+   "motif": null
+  },
+  {
+   "code": "3375160013151",
+   "nom": "Mayonnaise authentique",
+   "alertes": [
+    "oeufs"
+   ],
+   "fiche_defectueuse": true,
+   "motif": "liste d'ingrédients illisible, absente ou manifestement incomplète"
+  },
+  {
+   "code": "3392590202399",
+   "nom": "4 croissants",
+   "alertes": [
+    "oeufs"
+   ],
+   "fiche_defectueuse": false,
+   "motif": null
+  },
+  {
+   "code": "3394610000237",
+   "nom": "Rouille traditionnelle",
+   "alertes": [
+    "moutarde"
+   ],
+   "fiche_defectueuse": false,
+   "motif": null
+  },
+  {
+   "code": "3394610005706",
+   "nom": "Rillettes de bar au Yuzu",
+   "alertes": [
+    "poisson"
+   ],
+   "fiche_defectueuse": true,
+   "motif": "allergène présent dans la fiche mais mal écrit ou sous un autre nom"
+  },
+  {
+   "code": "3411061111043",
+   "nom": "Ciboulette inspiration fraîcheur",
+   "alertes": [
+    "sulfites"
+   ],
+   "fiche_defectueuse": false,
+   "motif": null
+  },
+  {
+   "code": "3415587546013",
+   "nom": "Smooth Vanilla Ice Cream Bars",
+   "alertes": [
+    "oeufs"
+   ],
+   "fiche_defectueuse": false,
+   "motif": null
+  },
+  {
+   "code": "3415587547010",
+   "nom": "Chucky salted caramel",
+   "alertes": [
+    "oeufs"
+   ],
+   "fiche_defectueuse": false,
+   "motif": null
+  },
+  {
+   "code": "3422440003354",
+   "nom": "Mouliné legumes verts",
+   "alertes": [
+    "celeri"
+   ],
+   "fiche_defectueuse": false,
+   "motif": null
+  },
+  {
+   "code": "3450970092043",
+   "nom": "Crevettes décortiquées cuites",
+   "alertes": [
+    "sulfites"
+   ],
+   "fiche_defectueuse": false,
+   "motif": null
+  },
+  {
+   "code": "3450970107242",
+   "nom": "Potage tomate aux vermicelles",
+   "alertes": [
+    "gluten"
+   ],
+   "fiche_defectueuse": true,
+   "motif": "allergène présent dans la fiche mais mal écrit ou sous un autre nom"
+  },
+  {
+   "code": "3450970179195",
+   "nom": "Paëlla volaille et moules",
+   "alertes": [
+    "crustaces",
+    "poisson"
+   ],
+   "fiche_defectueuse": false,
+   "motif": null
+  },
+  {
+   "code": "3456772023391",
+   "nom": "La Crème Chocolat Caramel Saveur Cacahuète",
+   "alertes": [
+    "arachides"
+   ],
+   "fiche_defectueuse": false,
+   "motif": null
+  },
+  {
+   "code": "3502490258833",
+   "nom": "Doumix Délice Chocolat",
+   "alertes": [
+    "soja"
+   ],
+   "fiche_defectueuse": false,
+   "motif": null
+  },
+  {
+   "code": "3537580709650",
+   "nom": "Sauce apéro à l'indienne curry",
+   "alertes": [
+    "moutarde"
+   ],
+   "fiche_defectueuse": false,
+   "motif": null
+  },
+  {
+   "code": "3564700003343",
+   "nom": "Sirop d'orgeat",
+   "alertes": [
+    "fruits_a_coque"
+   ],
+   "fiche_defectueuse": false,
+   "motif": null
+  },
+  {
+   "code": "3564700009994",
+   "nom": "Choucroute garnie",
+   "alertes": [
+    "sulfites"
+   ],
+   "fiche_defectueuse": false,
+   "motif": null
+  },
+  {
+   "code": "3564700486832",
+   "nom": "Gaufrettes praliné recouvertes de chocolat au lait",
+   "alertes": [
+    "soja"
+   ],
+   "fiche_defectueuse": false,
+   "motif": null
+  },
+  {
+   "code": "3564700509975",
+   "nom": "Pommes duchesse",
+   "alertes": [
+    "oeufs"
+   ],
+   "fiche_defectueuse": false,
+   "motif": null
+  },
+  {
+   "code": "3564700600610",
+   "nom": "Feuilleté glacé caramel",
+   "alertes": [
+    "gluten"
+   ],
+   "fiche_defectueuse": false,
+   "motif": null
+  },
+  {
+   "code": "3564700623244",
+   "nom": "Trium noix de coco x 4",
+   "alertes": [
+    "soja"
+   ],
+   "fiche_defectueuse": false,
+   "motif": null
+  },
+  {
+   "code": "3564700748695",
+   "nom": "Légumes Pour Potage",
+   "alertes": [
+    "celeri"
+   ],
+   "fiche_defectueuse": false,
+   "motif": null
+  },
+  {
+   "code": "3564700785492",
+   "nom": "Gaufrette roulée nappée de chocolat au lait",
+   "alertes": [
+    "soja"
+   ],
+   "fiche_defectueuse": false,
+   "motif": null
+  },
+  {
+   "code": "3564700786321",
+   "nom": "Sauce crudités caesar",
+   "alertes": [
+    "moutarde"
+   ],
+   "fiche_defectueuse": false,
+   "motif": null
+  },
+  {
+   "code": "3564700809488",
+   "nom": "Crevettes d'argentine 8/12",
+   "alertes": [
+    "crustaces"
+   ],
+   "fiche_defectueuse": true,
+   "motif": "allergène présent dans la fiche mais mal écrit ou sous un autre nom"
+  },
+  {
+   "code": "3564700857670",
+   "nom": "La Gaufrette roulée chocolat noir",
+   "alertes": [
+    "soja"
+   ],
+   "fiche_defectueuse": false,
+   "motif": null
+  },
+  {
+   "code": "3564700880302",
+   "nom": "Liégeois saveur pistache x 4",
+   "alertes": [
+    "fruits_a_coque"
+   ],
+   "fiche_defectueuse": false,
+   "motif": null
+  },
+  {
+   "code": "3564706537385",
+   "nom": "Salade croquante",
+   "alertes": [
+    "moutarde"
+   ],
+   "fiche_defectueuse": false,
+   "motif": null
+  },
+  {
+   "code": "3564706556331",
+   "nom": "Copains Copines",
+   "alertes": [
+    "soja",
+    "lait"
+   ],
+   "fiche_defectueuse": false,
+   "motif": null
+  },
+  {
+   "code": "3564706584242",
+   "nom": "Glace vanille pecan",
+   "alertes": [
+    "fruits_a_coque"
+   ],
+   "fiche_defectueuse": true,
+   "motif": "liste d'ingrédients illisible, absente ou manifestement incomplète"
+  },
+  {
+   "code": "3564706645608",
+   "nom": "Côté Croc - Mini cheese Burger au cheddar",
+   "alertes": [
+    "moutarde"
+   ],
+   "fiche_defectueuse": false,
+   "motif": null
+  },
+  {
+   "code": "3564706660762",
+   "nom": "Vanille éclats de noisettes",
+   "alertes": [
+    "soja"
+   ],
+   "fiche_defectueuse": false,
+   "motif": null
+  },
+  {
+   "code": "3564706660847",
+   "nom": "Trium",
+   "alertes": [
+    "gluten"
+   ],
+   "fiche_defectueuse": true,
+   "motif": "allergène présent dans la fiche mais mal écrit ou sous un autre nom"
+  },
+  {
+   "code": "3564706660922",
+   "nom": "Pistache chocolat éclats de nougatine",
+   "alertes": [
+    "soja"
+   ],
+   "fiche_defectueuse": false,
+   "motif": null
+  },
+  {
+   "code": "3564706661202",
+   "nom": "Cônes vanille caramel beurre salé",
+   "alertes": [
+    "gluten",
+    "soja"
+   ],
+   "fiche_defectueuse": true,
+   "motif": "liste d'ingrédients illisible, absente ou manifestement incomplète"
+  },
+  {
+   "code": "3564706712522",
+   "nom": "Macaroni et boulettes",
+   "alertes": [
+    "gluten"
+   ],
+   "fiche_defectueuse": true,
+   "motif": "liste d'ingrédients illisible, absente ou manifestement incomplète"
+  },
+  {
+   "code": "3564706738980",
+   "nom": "Nouilles instantanées saveur boeuf",
+   "alertes": [
+    "soja"
+   ],
+   "fiche_defectueuse": false,
+   "motif": null
+  },
+  {
+   "code": "3564706741065",
+   "nom": "Choux blanc carottes à assaisonner",
+   "alertes": [
+    "moutarde"
+   ],
+   "fiche_defectueuse": false,
+   "motif": null
+  },
+  {
+   "code": "3564706765894",
+   "nom": "Petit pot de crème chocolat saveur noisette",
+   "alertes": [
+    "oeufs",
+    "fruits_a_coque"
+   ],
+   "fiche_defectueuse": true,
+   "motif": "allergène présent dans la fiche mais mal écrit ou sous un autre nom"
+  },
+  {
+   "code": "3564706816756",
+   "nom": "Petites gambas tagliatelles pesto",
+   "alertes": [
+    "poisson"
+   ],
+   "fiche_defectueuse": false,
+   "motif": null
+  },
+  {
+   "code": "3564707184366",
+   "nom": "Boule tomate ultra croustillante",
+   "alertes": [
+    "gluten"
+   ],
+   "fiche_defectueuse": false,
+   "motif": null
+  },
+  {
+   "code": "3564709199580",
+   "nom": "Vinaigre de cidre",
+   "alertes": [
+    "sulfites"
+   ],
+   "fiche_defectueuse": false,
+   "motif": null
+  },
+  {
+   "code": "3567891101003",
+   "nom": "DOS DE CABILLAUD",
+   "alertes": [
+    "poisson"
+   ],
+   "fiche_defectueuse": true,
+   "motif": "liste d'ingrédients illisible, absente ou manifestement incomplète"
+  },
+  {
+   "code": "3585510020191",
+   "nom": "Tapenade",
+   "alertes": [
+    "poisson"
+   ],
+   "fiche_defectueuse": false,
+   "motif": null
+  },
+  {
+   "code": "3585510021044",
+   "nom": "Houmous aux poivrons",
+   "alertes": [
+    "sesame"
+   ],
+   "fiche_defectueuse": false,
+   "motif": null
+  },
+  {
+   "code": "3587220003846",
+   "nom": "4 Brioch'Burger Vegan",
+   "alertes": [
+    "sesame"
+   ],
+   "fiche_defectueuse": false,
+   "motif": null
+  },
+  {
+   "code": "3592860010512",
+   "nom": "Cornichons Manhattan",
+   "alertes": [
+    "moutarde"
+   ],
+   "fiche_defectueuse": false,
+   "motif": null
+  },
+  {
+   "code": "3592860012004",
+   "nom": "cornichons polonais",
+   "alertes": [
+    "moutarde"
+   ],
+   "fiche_defectueuse": false,
+   "motif": null
+  },
+  {
+   "code": "3592860018815",
+   "nom": "Mayonnaise Wasabi",
+   "alertes": [
+    "moutarde"
+   ],
+   "fiche_defectueuse": false,
+   "motif": null
+  },
+  {
+   "code": "3592860084223",
+   "nom": "Houmous et pignons",
+   "alertes": [
+    "sesame"
+   ],
+   "fiche_defectueuse": false,
+   "motif": null
+  },
+  {
+   "code": "3596580001225",
+   "nom": "Le Campagnou Beurre",
+   "alertes": [
+    "lait"
+   ],
+   "fiche_defectueuse": true,
+   "motif": "liste d'ingrédients illisible, absente ou manifestement incomplète"
+  },
+  {
+   "code": "3599741003236",
+   "nom": "Mini-Churros de Pomme de Terre",
+   "alertes": [
+    "poisson"
+   ],
+   "fiche_defectueuse": false,
+   "motif": null
+  },
+  {
+   "code": "3600900022729",
+   "nom": "Tapioca",
+   "alertes": [
+    "fruits_a_coque"
+   ],
+   "fiche_defectueuse": false,
+   "motif": null
+  },
+  {
+   "code": "3660861021346",
+   "nom": "Linguine aux œufs frais",
+   "alertes": [
+    "gluten",
+    "oeufs"
+   ],
+   "fiche_defectueuse": true,
+   "motif": "liste d'ingrédients illisible, absente ou manifestement incomplète"
+  },
+  {
+   "code": "3660861021735",
+   "nom": "grandes coquillettes",
+   "alertes": [
+    "gluten"
+   ],
+   "fiche_defectueuse": true,
+   "motif": "liste d'ingrédients illisible, absente ou manifestement incomplète"
+  },
+  {
+   "code": "3661112058876",
+   "nom": "Pâté de Tête",
+   "alertes": [
+    "sulfites"
+   ],
+   "fiche_defectueuse": false,
+   "motif": null
+  },
+  {
+   "code": "3661112082864",
+   "nom": "Pavés dans la tranche x 2 - Longpack",
+   "alertes": [
+    "gluten"
+   ],
+   "fiche_defectueuse": true,
+   "motif": "liste d'ingrédients illisible, absente ou manifestement incomplète"
+  },
+  {
+   "code": "3661112850975",
+   "nom": "Burger moelleux",
+   "alertes": [
+    "oeufs"
+   ],
+   "fiche_defectueuse": false,
+   "motif": null
+  },
+  {
+   "code": "3661945740191",
+   "nom": "Pois vert au wasabi",
+   "alertes": [
+    "moutarde"
+   ],
+   "fiche_defectueuse": false,
+   "motif": null
+  },
+  {
+   "code": "3661945883591",
+   "nom": "Salade de konjac",
+   "alertes": [
+    "sulfites"
+   ],
+   "fiche_defectueuse": false,
+   "motif": null
+  },
+  {
+   "code": "3664335052416",
+   "nom": "Bouchées à la reine",
+   "alertes": [
+    "oeufs"
+   ],
+   "fiche_defectueuse": false,
+   "motif": null
+  },
+  {
+   "code": "3700141401250",
+   "nom": "Cachir gout viande",
+   "alertes": [
+    "soja"
+   ],
+   "fiche_defectueuse": true,
+   "motif": "liste d'ingrédients illisible, absente ou manifestement incomplète"
+  },
+  {
+   "code": "3700417301819",
+   "nom": "Teppanyaki",
+   "alertes": [
+    "poisson"
+   ],
+   "fiche_defectueuse": false,
+   "motif": null
+  },
+  {
+   "code": "3700417302458",
+   "nom": "Tsukune boulettes de poulet à la japonaise",
+   "alertes": [
+    "gluten",
+    "soja",
+    "sesame"
+   ],
+   "fiche_defectueuse": true,
+   "motif": "liste d'ingrédients illisible, absente ou manifestement incomplète"
+  },
+  {
+   "code": "3701035103274",
+   "nom": "Sauce Caesar",
+   "alertes": [
+    "poisson"
+   ],
+   "fiche_defectueuse": false,
+   "motif": null
+  },
+  {
+   "code": "3760113767821",
+   "nom": "Taralli",
+   "alertes": [
+    "sulfites"
+   ],
+   "fiche_defectueuse": false,
+   "motif": null
+  },
+  {
+   "code": "3760132083285",
+   "nom": "Velouté de 5 légumes, bio",
+   "alertes": [
+    "celeri"
+   ],
+   "fiche_defectueuse": false,
+   "motif": null
+  },
+  {
+   "code": "3770027102021",
+   "nom": "Ginjer",
+   "alertes": [
+    "soja"
+   ],
+   "fiche_defectueuse": false,
+   "motif": null
+  },
+  {
+   "code": "3800020491416",
+   "nom": "Tablette double chocolat",
+   "alertes": [
+    "soja"
+   ],
+   "fiche_defectueuse": false,
+   "motif": null
+  },
+  {
+   "code": "4014400400007",
+   "nom": "Toffifee",
+   "alertes": [
+    "oeufs"
+   ],
+   "fiche_defectueuse": false,
+   "motif": null
+  },
+  {
+   "code": "4062300381414",
+   "nom": "Poêlée de légumes et semoule",
+   "alertes": [
+    "celeri"
+   ],
+   "fiche_defectueuse": false,
+   "motif": null
+  },
+  {
+   "code": "5000159561204",
+   "nom": "Minis mars Twix",
+   "alertes": [
+    "gluten",
+    "soja",
+    "lait"
+   ],
+   "fiche_defectueuse": true,
+   "motif": "liste d'ingrédients illisible, absente ou manifestement incomplète"
+  },
+  {
+   "code": "5000354918841",
+   "nom": "Soße, Butter Chicken Curry",
+   "alertes": [
+    "moutarde"
+   ],
+   "fiche_defectueuse": false,
+   "motif": null
+  },
+  {
+   "code": "5011308004374",
+   "nom": "Pâte de Curry Butter Chicken",
+   "alertes": [
+    "moutarde"
+   ],
+   "fiche_defectueuse": false,
+   "motif": null
+  },
+  {
+   "code": "5011308303170",
+   "nom": "Tikka masala epice",
+   "alertes": [
+    "fruits_a_coque"
+   ],
+   "fiche_defectueuse": false,
+   "motif": null
+  },
+  {
+   "code": "5011308700351",
+   "nom": "Pâte de curry Tandoori",
+   "alertes": [
+    "moutarde"
+   ],
+   "fiche_defectueuse": false,
+   "motif": null
+  },
+  {
+   "code": "5060402909566",
+   "nom": "Cookies Mars",
+   "alertes": [
+    "oeufs"
+   ],
+   "fiche_defectueuse": false,
+   "motif": null
+  },
+  {
+   "code": "5410221506604",
+   "nom": "Dr pepper",
+   "alertes": [
+    "sulfites"
+   ],
+   "fiche_defectueuse": false,
+   "motif": null
+  },
+  {
+   "code": "5601119008991",
+   "nom": "Chouriço com feijao branco",
+   "alertes": [
+    "sulfites"
+   ],
+   "fiche_defectueuse": true,
+   "motif": "liste d'ingrédients illisible, absente ou manifestement incomplète"
+  },
+  {
+   "code": "5900020040275",
+   "nom": "NESTLE NESQUIK Barres de Céréales 8x25g",
+   "alertes": [
+    "soja"
+   ],
+   "fiche_defectueuse": false,
+   "motif": null
+  },
+  {
+   "code": "5900130042701",
+   "nom": "Milka Butter Cookie Ice Cream",
+   "alertes": [
+    "soja",
+    "lait"
+   ],
+   "fiche_defectueuse": true,
+   "motif": "liste d'ingrédients illisible, absente ou manifestement incomplète"
+  },
+  {
+   "code": "76106750",
+   "nom": "Jus de citron",
+   "alertes": [
+    "sulfites"
+   ],
+   "fiche_defectueuse": true,
+   "motif": "allergène présent dans la fiche mais mal écrit ou sous un autre nom"
+  },
+  {
+   "code": "7613035287167",
+   "nom": "KNACKI Saucisses 100% Poulet x6 - 210g",
+   "alertes": [
+    "celeri"
+   ],
+   "fiche_defectueuse": false,
+   "motif": null
+  },
+  {
+   "code": "7613035937420",
+   "nom": "HERTA Knacki Veggie Saucisses végétales x6 -210g",
+   "alertes": [
+    "celeri"
+   ],
+   "fiche_defectueuse": false,
+   "motif": null
+  },
+  {
+   "code": "7622201133337",
+   "nom": "Figolu",
+   "alertes": [
+    "oeufs"
+   ],
+   "fiche_defectueuse": false,
+   "motif": null
+  },
+  {
+   "code": "7622201680534",
+   "nom": "Guet Apens",
+   "alertes": [
+    "fruits_a_coque"
+   ],
+   "fiche_defectueuse": false,
+   "motif": null
+  },
+  {
+   "code": "7622202284335",
+   "nom": "Chocolat lait Noisettes entières",
+   "alertes": [
+    "soja"
+   ],
+   "fiche_defectueuse": false,
+   "motif": null
+  },
+  {
+   "code": "7622210100917",
+   "nom": "Milka galette choco",
+   "alertes": [
+    "fruits_a_coque"
+   ],
+   "fiche_defectueuse": false,
+   "motif": null
+  },
+  {
+   "code": "8000500406267",
+   "nom": "Triple Expérience Caramel",
+   "alertes": [
+    "gluten"
+   ],
+   "fiche_defectueuse": false,
+   "motif": null
+  },
+  {
+   "code": "8000500458365",
+   "nom": "Kinder balls",
+   "alertes": [
+    "soja"
+   ],
+   "fiche_defectueuse": false,
+   "motif": null
+  },
+  {
+   "code": "8001250201041",
+   "nom": "Tagliatelle Nidi Uovo GR 250",
+   "alertes": [
+    "gluten"
+   ],
+   "fiche_defectueuse": true,
+   "motif": "liste d'ingrédients illisible, absente ou manifestement incomplète"
+  },
+  {
+   "code": "8001585010677",
+   "nom": "balconi",
+   "alertes": [
+    "gluten",
+    "oeufs"
+   ],
+   "fiche_defectueuse": false,
+   "motif": null
+  },
+  {
+   "code": "8005658008967",
+   "nom": "250G 1 / 2 LUNE RICOTTA RUCOLA GALILEO",
+   "alertes": [
+    "poisson"
+   ],
+   "fiche_defectueuse": false,
+   "motif": null
+  },
+  {
+   "code": "8008698012246",
+   "nom": "Hamburger 4 x (300g)",
+   "alertes": [
+    "sesame"
+   ],
+   "fiche_defectueuse": false,
+   "motif": null
+  },
+  {
+   "code": "8008698040423",
+   "nom": "Financiers",
+   "alertes": [
+    "lait"
+   ],
+   "fiche_defectueuse": false,
+   "motif": null
+  },
+  {
+   "code": "8015057000431",
+   "nom": "Gnocchi farcis au fromage",
+   "alertes": [
+    "gluten"
+   ],
+   "fiche_defectueuse": false,
+   "motif": null
+  },
+  {
+   "code": "8015565030463",
+   "nom": "Cantucci chocolate",
+   "alertes": [
+    "gluten",
+    "oeufs"
+   ],
+   "fiche_defectueuse": true,
+   "motif": "liste d'ingrédients illisible, absente ou manifestement incomplète"
+  },
+  {
+   "code": "80969112",
+   "nom": "Weinachtsman",
+   "alertes": [
+    "soja",
+    "lait"
+   ],
+   "fiche_defectueuse": true,
+   "motif": "liste d'ingrédients illisible, absente ou manifestement incomplète"
+  },
+  {
+   "code": "8410285102603",
+   "nom": "Nesquik shake",
+   "alertes": [
+    "soja"
+   ],
+   "fiche_defectueuse": false,
+   "motif": null
+  },
+  {
+   "code": "8412164000734",
+   "nom": "bouillon de poulet",
+   "alertes": [
+    "celeri"
+   ],
+   "fiche_defectueuse": false,
+   "motif": null
+  },
+  {
+   "code": "8445292058087",
+   "nom": "MAGGI® Soupe Velouté de champignons 1L",
+   "alertes": [
+    "celeri"
+   ],
+   "fiche_defectueuse": false,
+   "motif": null
+  },
+  {
+   "code": "8710438124026",
+   "nom": "Original Bun's Jambon Ketchup",
+   "alertes": [
+    "celeri",
+    "moutarde"
+   ],
+   "fiche_defectueuse": false,
+   "motif": null
+  },
+  {
+   "code": "8711200461004",
+   "nom": "Amora Sauce Crudites Caesar Bouteille 380ml",
+   "alertes": [
+    "poisson"
+   ],
+   "fiche_defectueuse": false,
+   "motif": null
+  },
+  {
+   "code": "8712566145003",
+   "nom": "Amora Mayonnaise Recette Fouettée Flacon Souple 398g",
+   "alertes": [
+    "moutarde"
+   ],
+   "fiche_defectueuse": false,
+   "motif": null
+  },
+  {
+   "code": "8713516750049",
+   "nom": "Fricadelle",
+   "alertes": [
+    "moutarde"
+   ],
+   "fiche_defectueuse": false,
+   "motif": null
+  },
+  {
+   "code": "8714100846155",
+   "nom": "Maille Vinaigrette Légère aux 3 Vinaigres pointe d'Orange 360ml",
+   "alertes": [
+    "sulfites"
+   ],
+   "fiche_defectueuse": false,
+   "motif": null
+  },
+  {
+   "code": "8714100846179",
+   "nom": "Maille Vinaigrette Légère Vinaigre de Vin Rouge & Échalotes 360ml",
+   "alertes": [
+    "sulfites"
+   ],
+   "fiche_defectueuse": false,
+   "motif": null
+  },
+  {
+   "code": "8715700417332",
+   "nom": "Sauce 3 Poivres",
+   "alertes": [
+    "moutarde"
+   ],
+   "fiche_defectueuse": false,
+   "motif": null
+  },
+  {
+   "code": "8720182306456",
+   "nom": "Maille Sauce Bourguignonne Touche de Châtaigne Bocal 190g",
+   "alertes": [
+    "sulfites"
+   ],
+   "fiche_defectueuse": false,
+   "motif": null
+  },
+  {
+   "code": "8720182748492",
+   "nom": "Amora Sauce pour Cheeseburger Flacon Souple 250g",
+   "alertes": [
+    "moutarde"
+   ],
+   "fiche_defectueuse": false,
+   "motif": null
+  },
+  {
+   "code": "8721201921896",
+   "nom": "Maille Vinaigrette Légère Agrumes Miel 360ml",
+   "alertes": [
+    "sulfites"
+   ],
+   "fiche_defectueuse": false,
+   "motif": null
+  },
+  {
+   "code": "8801043007344",
+   "nom": "Chips Onion Rondelle épicé Nongshim 40G Corée",
+   "alertes": [
+    "poisson",
+    "soja"
+   ],
+   "fiche_defectueuse": false,
+   "motif": null
+  },
+  {
+   "code": "8934563465131",
+   "nom": "Nouille shoyu ( sauce soja)",
+   "alertes": [
+    "gluten"
+   ],
+   "fiche_defectueuse": false,
+   "motif": null
+  }
+ ]
+}

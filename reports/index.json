@@ -1,0 +1,16 @@
+{
+ "requetes": 325,
+ "produits": 7442,
+ "mots": {
+  "premier_juste": 0.551,
+  "precision_10": 0.461
+ },
+ "sens": {
+  "premier_juste": 0.342,
+  "precision_10": 0.222
+ },
+ "hybride": {
+  "premier_juste": 0.563,
+  "precision_10": 0.445
+ }
+}

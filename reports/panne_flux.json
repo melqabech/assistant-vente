@@ -1,0 +1,21 @@
+{
+ "messages": 30692,
+ "doublons_ajoutes": 2762,
+ "illisibles": 303,
+ "arrets_brutaux": 6,
+ "fiches_ecrites_a_chaque_arret": [
+  1168,
+  1625,
+  1625,
+  2067,
+  2491,
+  3440
+ ],
+ "duree_s": 194,
+ "produits": 8077,
+ "ecarts_postgresql": 0,
+ "ecarts_qdrant": 0,
+ "fiches_mongo": 8077,
+ "points_qdrant": 8077,
+ "dernier_lot": "T {'prix': 0, 'stock': 0, 'fiches': 5613, 'vecteurs': 4637, 'rejets': 0}"
+}

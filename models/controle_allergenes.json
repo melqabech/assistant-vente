@@ -1,0 +1,288 @@
+{
+ "n": {
+  "apprentissage": 258799,
+  "validation": 13459,
+  "test": 16947,
+  "magasin": 6321
+ },
+ "ap_test_reseau": {
+  "gluten": 0.8842528096267206,
+  "crustaces": 0.66505959502776,
+  "oeufs": 0.7882588537921479,
+  "poisson": 0.8541510934648557,
+  "arachides": 0.493208242430345,
+  "soja": 0.5647516111023773,
+  "lait": 0.9248627033564558,
+  "fruits_a_coque": 0.6795145260805487,
+  "celeri": 0.3632811626189696,
+  "moutarde": 0.6321686113056745,
+  "sesame": 0.42858968139824094,
+  "sulfites": 0.4570246575851189,
+  "lupin": 0.10968312427469248,
+  "mollusques": 0.4601072376877753
+ },
+ "ap_test_lineaire": {
+  "gluten": 0.8760404450001865,
+  "crustaces": 0.6605558295544776,
+  "oeufs": 0.7836582677328833,
+  "poisson": 0.863928391505751,
+  "arachides": 0.5254490568623041,
+  "soja": 0.5297487899768406,
+  "lait": 0.9202696985630514,
+  "fruits_a_coque": 0.7054499493732415,
+  "celeri": 0.30634661907007915,
+  "moutarde": 0.641786950625936,
+  "sesame": 0.43203614575878474,
+  "sulfites": 0.4707033039332288,
+  "lupin": 0.1799294339321962,
+  "mollusques": 0.4656404450095168
+ },
+ "ap_magasin_reseau": {
+  "gluten": 0.9612015272154721,
+  "crustaces": 0.7378155226798933,
+  "oeufs": 0.8775551601843458,
+  "poisson": 0.9170405419059486,
+  "arachides": 0.6730736521331095,
+  "soja": 0.8304504643774226,
+  "lait": 0.9644906009249931,
+  "fruits_a_coque": 0.7871141355217972,
+  "celeri": 0.5840243484881111,
+  "moutarde": 0.6527306029579822,
+  "sesame": 0.48544014450015904,
+  "sulfites": 0.5806044525913248,
+  "lupin": 0.09960831194503197,
+  "mollusques": 0.7051322967569653
+ },
+ "rappel_test": {
+  "gluten": {
+   "n": 4648,
+   "detectes": 0.5182874354561101,
+   "fausses_alertes": 0.00910643141718839
+  },
+  "crustaces": {
+   "n": 394,
+   "detectes": 0.5406091370558376,
+   "fausses_alertes": 0.002597716426025494
+  },
+  "oeufs": {
+   "n": 2516,
+   "detectes": 0.4507154213036566,
+   "fausses_alertes": 0.010463585337121474
+  },
+  "poisson": {
+   "n": 1150,
+   "detectes": 0.7747826086956522,
+   "fausses_alertes": 0.006456922200417801
+  },
+  "arachides": {
+   "n": 294,
+   "detectes": 0.3741496598639456,
+   "fausses_alertes": 0.0012009848075421846
+  },
+  "soja": {
+   "n": 1823,
+   "detectes": 0.22709818979703786,
+   "fausses_alertes": 0.007074847923829675
+  },
+  "lait": {
+   "n": 6352,
+   "detectes": 0.6102015113350125,
+   "fausses_alertes": 0.01566776781500708
+  },
+  "fruits_a_coque": {
+   "n": 1447,
+   "detectes": 0.47753973738769867,
+   "fausses_alertes": 0.009548387096774193
+  },
+  "celeri": {
+   "n": 491,
+   "detectes": 0.23014256619144602,
+   "fausses_alertes": 0.005043753038405444
+  },
+  "moutarde": {
+   "n": 763,
+   "detectes": 0.5176933158584535,
+   "fausses_alertes": 0.008588729609490855
+  },
+  "sesame": {
+   "n": 459,
+   "detectes": 0.2549019607843137,
+   "fausses_alertes": 0.0027292576419213972
+  },
+  "sulfites": {
+   "n": 841,
+   "detectes": 0.31391200951248516,
+   "fausses_alertes": 0.009996274680243387
+  },
+  "lupin": {
+   "n": 84,
+   "detectes": 0.03571428571428571,
+   "fausses_alertes": 0.00011860285832888572
+  },
+  "mollusques": {
+   "n": 267,
+   "detectes": 0.32209737827715357,
+   "fausses_alertes": 0.0011390887290167865
+  }
+ },
+ "rappel_test_lineaire": {
+  "gluten": {
+   "n": 4648,
+   "detectes": 0.4612736660929432,
+   "fausses_alertes": 0.008455972030246362
+  },
+  "crustaces": {
+   "n": 394,
+   "detectes": 0.6015228426395939,
+   "fausses_alertes": 0.008518093396967318
+  },
+  "oeufs": {
+   "n": 2516,
+   "detectes": 0.4034181240063593,
+   "fausses_alertes": 0.009216270528722889
+  },
+  "poisson": {
+   "n": 1150,
+   "detectes": 0.8182608695652174,
+   "fausses_alertes": 0.014053301259732861
+  },
+  "arachides": {
+   "n": 294,
+   "detectes": 0.48299319727891155,
+   "fausses_alertes": 0.006905662643367561
+  },
+  "soja": {
+   "n": 1823,
+   "detectes": 0.20735052111903457,
+   "fausses_alertes": 0.00945517058979106
+  },
+  "lait": {
+   "n": 6352,
+   "detectes": 0.5780856423173804,
+   "fausses_alertes": 0.01406323737612081
+  },
+  "fruits_a_coque": {
+   "n": 1447,
+   "detectes": 0.49550794747753973,
+   "fausses_alertes": 0.007741935483870968
+  },
+  "celeri": {
+   "n": 491,
+   "detectes": 0.164969450101833,
+   "fausses_alertes": 0.003949927078269324
+  },
+  "moutarde": {
+   "n": 763,
+   "detectes": 0.5963302752293578,
+   "fausses_alertes": 0.014149777558082057
+  },
+  "sesame": {
+   "n": 459,
+   "detectes": 0.37037037037037035,
+   "fausses_alertes": 0.007884522076661815
+  },
+  "sulfites": {
+   "n": 841,
+   "detectes": 0.36028537455410226,
+   "fausses_alertes": 0.01086551595678629
+  },
+  "lupin": {
+   "n": 84,
+   "detectes": 0.27380952380952384,
+   "fausses_alertes": 0.005337128624799858
+  },
+  "mollusques": {
+   "n": 267,
+   "detectes": 0.4756554307116105,
+   "fausses_alertes": 0.01288968824940048
+  }
+ },
+ "rappel_magasin": {
+  "gluten": {
+   "n": 2135,
+   "detectes": 0.6407494145199063,
+   "fausses_alertes": 0.005255613951266125
+  },
+  "crustaces": {
+   "n": 131,
+   "detectes": 0.5419847328244275,
+   "fausses_alertes": 0.0012924071082390954
+  },
+  "oeufs": {
+   "n": 992,
+   "detectes": 0.5403225806451613,
+   "fausses_alertes": 0.005066616626008632
+  },
+  "poisson": {
+   "n": 424,
+   "detectes": 0.8254716981132075,
+   "fausses_alertes": 0.005426488044768527
+  },
+  "arachides": {
+   "n": 87,
+   "detectes": 0.5287356321839081,
+   "fausses_alertes": 0.00048123195380173246
+  },
+  "soja": {
+   "n": 904,
+   "detectes": 0.4424778761061947,
+   "fausses_alertes": 0.0049843086579287425
+  },
+  "lait": {
+   "n": 2572,
+   "detectes": 0.676905132192846,
+   "fausses_alertes": 0.00480128034142438
+  },
+  "fruits_a_coque": {
+   "n": 465,
+   "detectes": 0.5483870967741935,
+   "fausses_alertes": 0.005122950819672131
+  },
+  "celeri": {
+   "n": 262,
+   "detectes": 0.3931297709923664,
+   "fausses_alertes": 0.006766793200198053
+  },
+  "moutarde": {
+   "n": 286,
+   "detectes": 0.47202797202797203,
+   "fausses_alertes": 0.00463960231980116
+  },
+  "sesame": {
+   "n": 95,
+   "detectes": 0.3473684210526316,
+   "fausses_alertes": 0.0017667844522968198
+  },
+  "sulfites": {
+   "n": 209,
+   "detectes": 0.4019138755980861,
+   "fausses_alertes": 0.004908376963350785
+  },
+  "lupin": {
+   "n": 19,
+   "detectes": 0.0,
+   "fausses_alertes": 0.0
+  },
+  "mollusques": {
+   "n": 83,
+   "detectes": 0.5421686746987951,
+   "fausses_alertes": 0.0003206155819172812
+  }
+ },
+ "seuils": {
+  "gluten": 0.9240403771400452,
+  "crustaces": 0.5,
+  "oeufs": 0.8295168280601501,
+  "poisson": 0.5,
+  "arachides": 0.5,
+  "soja": 0.7515333890914917,
+  "lait": 0.90082848072052,
+  "fruits_a_coque": 0.5,
+  "celeri": 0.5,
+  "moutarde": 0.5,
+  "sesame": 0.5,
+  "sulfites": 0.5,
+  "lupin": 0.5,
+  "mollusques": 0.5
+ }
+}
