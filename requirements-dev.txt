@@ -1,0 +1,10 @@
+-r requirements.txt
+duckdb
+matplotlib
+onnx
+onnxscript
+pandas
+pyarrow
+pytest
+scikit-learn
+torch

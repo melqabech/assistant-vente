@@ -1,0 +1,13 @@
+confluent-kafka==2.16.2
+fastapi
+fastembed==0.10.0
+httpx
+langgraph==1.3.6
+numpy
+psycopg[binary]
+pydantic
+pymongo==4.20.3
+PyYAML
+qdrant-client==1.21.0
+streamlit
+uvicorn
